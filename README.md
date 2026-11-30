@@ -1,4 +1,4 @@
-# Belay [![License](https://img.shields.io/github/license/dillonshephard/belay-lang?color=blue)](https://github.com/dillonshephard/belay-lang/blob/main/LICENSE)
+# Belay [![License](https://img.shields.io/github/license/dillonshephard/belay-lang?color=green)](https://github.com/dillonshephard/belay-lang/blob/main/LICENSE)
 
 <p align="center">
     <a id="banner-logo" href="https://github.com/dillonshephard/belay-lang">
